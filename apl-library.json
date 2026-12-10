@@ -1,0 +1,20 @@
+{
+  "name": "htmldate",
+  "package": "htmldate",
+  "version": "1.0.0",
+  "title": "مكتبة htmldate للغة APL",
+  "description": "مكتبة htmldate للغة APL. كلمات عربية للغة APL تلف حزمة htmldate.",
+  "entry": "htmldate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "htmldate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "htmldate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-htmldate"
+}
