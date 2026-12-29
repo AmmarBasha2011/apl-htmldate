@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة htmldate للغة APL
 
 مكتبة htmldate للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `htmldate`.
